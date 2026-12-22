@@ -1,4 +1,4 @@
-baseURL = "https://mostlylogical.com"
+baseURL = "https://jpcourtney.com"
 languageCode = "en-us"
 title = "Mostly Logical"
 theme = "PaperMod"
@@ -21,8 +21,8 @@ buildExpired = false
 
 [params]
   env = "production"
-  title = "Mostly Logical"
-  description = "Exploring data science, systems, and the gray areas where logic meets law and human behavior."
+  title = "John Paul 'JP' Courtney"
+  description = "IT Bachelor's Candidate (SUNY Canton) • Legal Studies Minor • Systems & Operations Support"
   author = "JP"
   defaultTheme = "auto" # Respects system preference + enables light/dark toggle
   disableThemeToggle = false
@@ -44,7 +44,7 @@ buildExpired = false
   # Home Page Bio Banner
   [params.homeInfoParams]
     title = "Hello and Welcome! 👋"
-    content = "I'm JP — an IT student exploring technology, data, and how the legal system adapts to emerging tools. Welcome to **Mostly Logical!**"
+    content = "I'm JP — an IT student exploring technology, data, and legal studies."
 
   # Social Icons (uncomment or add whichever ones you want)
 
