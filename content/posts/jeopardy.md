@@ -1,6 +1,6 @@
 +++
 date = '2026-12-10 19:25:00'
-draft = false
+draft = falsee
 title = 'Double Jeopardy: Amateur Musings.'
 +++
 
